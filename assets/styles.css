@@ -1,0 +1,19 @@
+/* Aquí puedes agregar estilos personalizados para mejorar la visualización y responsividad */
+@media (max-width: 768px) {
+  .historico-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+@media (min-width: 769px) {
+  .historico-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* Mejoras visuales para tarjetas */
+.historico-card {
+  transition: box-shadow 0.2s;
+}
+.historico-card:hover {
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.1);
+}
